@@ -1,0 +1,135 @@
+import { BioAsset } from './types';
+
+// Simulating a subset of the 1.2M rows for the demo
+export const MOCK_ASSETS: BioAsset[] = [
+  {
+    id: "1",
+    name: "Tyson Foods Processing Plant",
+    sector: "Food Manufacturers/Processors",
+    sub_sector: "Meat Processing",
+    city: "Springdale",
+    state: "AR",
+    zip_code: "72764",
+    lat: 36.1867,
+    lng: -94.1288,
+    waste_tons_yr: 15400,
+    search_index: "tyson foods processing plant food manufacturers/processors springdale ar"
+  },
+  {
+    id: "2",
+    name: "Kroger Marketplace #532",
+    sector: "Food Wholesale/Retail",
+    sub_sector: "Supermarket",
+    city: "Cincinnati",
+    state: "OH",
+    zip_code: "45202",
+    lat: 39.1031,
+    lng: -84.5120,
+    waste_tons_yr: 450,
+    search_index: "kroger marketplace #532 food wholesale/retail cincinnati oh"
+  },
+  {
+    id: "3",
+    name: "Happy Cow Dairy Farm",
+    sector: "Farm",
+    sub_sector: "Dairy Cattle",
+    city: "Madison",
+    state: "WI",
+    zip_code: "53703",
+    lat: 43.0731,
+    lng: -89.4012,
+    waste_tons_yr: 2100,
+    search_index: "happy cow dairy farm farm madison wi"
+  },
+  {
+    id: "4",
+    name: "General Mills Production Facility",
+    sector: "Food Manufacturers/Processors",
+    sub_sector: "Grain & Oilseed Milling",
+    city: "Cedar Rapids",
+    state: "IA",
+    zip_code: "52404",
+    lat: 41.9779,
+    lng: -91.6656,
+    waste_tons_yr: 8900,
+    search_index: "general mills production facility food manufacturers/processors cedar rapids ia"
+  },
+  {
+    id: "5",
+    name: "University of California - Davis Dining",
+    sector: "Educational Institutions",
+    sub_sector: "University",
+    city: "Davis",
+    state: "CA",
+    zip_code: "95616",
+    lat: 38.5382,
+    lng: -121.7617,
+    waste_tons_yr: 1200,
+    search_index: "university of california - davis dining educational institutions davis ca"
+  },
+  {
+    id: "6",
+    name: "Publix Super Market at Southgate",
+    sector: "Food Wholesale/Retail",
+    sub_sector: "Supermarket",
+    city: "Lakeland",
+    state: "FL",
+    zip_code: "33801",
+    lat: 28.0395,
+    lng: -81.9498,
+    waste_tons_yr: 320,
+    search_index: "publix super market at southgate food wholesale/retail lakeland fl"
+  },
+  {
+    id: "7",
+    name: "Marriott Downtown Metro Center",
+    sector: "Hospitality",
+    sub_sector: "Hotel",
+    city: "Washington",
+    state: "DC",
+    zip_code: "20005",
+    lat: 38.8977,
+    lng: -77.0365,
+    waste_tons_yr: 180,
+    search_index: "marriott downtown metro center hospitality washington dc"
+  },
+  {
+    id: "8",
+    name: "Idaho Potato Processors Inc",
+    sector: "Food Manufacturers/Processors",
+    sub_sector: "Fruit & Vegetable Preserving",
+    city: "Boise",
+    state: "ID",
+    zip_code: "83702",
+    lat: 43.6150,
+    lng: -116.2023,
+    waste_tons_yr: 12500,
+    search_index: "idaho potato processors inc food manufacturers/processors boise id"
+  },
+  {
+    id: "9",
+    name: "Texas State Penitentiary",
+    sector: "Correctional Facilities",
+    sub_sector: "Prison",
+    city: "Huntsville",
+    state: "TX",
+    zip_code: "77320",
+    lat: 30.7235,
+    lng: -95.5508,
+    waste_tons_yr: 650,
+    search_index: "texas state penitentiary correctional facilities huntsville tx"
+  },
+  {
+    id: "10",
+    name: "Cleveland Clinic Main Campus",
+    sector: "Healthcare",
+    sub_sector: "Hospital",
+    city: "Cleveland",
+    state: "OH",
+    zip_code: "44195",
+    lat: 41.5042,
+    lng: -81.6195,
+    waste_tons_yr: 950,
+    search_index: "cleveland clinic main campus healthcare cleveland oh"
+  }
+];

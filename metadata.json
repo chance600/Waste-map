@@ -1,0 +1,7 @@
+{
+  "name": "Bioeconomy Nexus",
+  "description": "A high-performance dashboard for visualizing US EPA Excess Food Opportunities, integrated with Gemini AI for grounded search and geolocation insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
